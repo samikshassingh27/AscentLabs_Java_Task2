@@ -1,0 +1,201 @@
+___________________________
+| WELCOME TO TEXT TOOLKIT |
+___________________________
+
+Enter a sentence: We ate lunch at noon
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 1
+
+__________ FULL TEXT ANALYSIS __________
+
+Original Sentence: We ate lunch at noon
+
+Reversed Sentence: noon ta hcnul eta eW
+
+Palindrome Words:
+Yes! noon is a palindrome.
+
+Total Vowels: 7
+Longest Word: lunch
+Total Words: 5
+Total Characters (excluding spaces): 16
+
+Word Frequency:
+we : 1
+ate : 1
+lunch : 1
+at : 1
+noon : 1
+
+________________________________________
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 2
+
+_________ PALINDROME CHECK _________
+Checking sentence: We ate lunch at noon
+Palindrome found: noon
+Result: The sentence contains palindrome word(s).
+______________________________________
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 3
+Total vowels: 7
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 4
+Reversed sentence: noon ta hcnul eta eW
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 5
+Longest word: lunch
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 6
+Total words: 5
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 7
+Total characters (excluding spaces): 16
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 8
+Enter the word to search: lunch
+'lunch' appears 1 time(s).
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 9
+Enter a new sentence: we did not ate lunch
+Sentence updated successfully!
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 4
+Reversed sentence: hcnul eta ton did ew
+
+______________ MENU ______________
+1. Display Full Text Analysis
+2. Check Palindrome
+3. Count Vowels
+4. Reverse Sentence
+5. Find Longest Word
+6. Count Words
+7. Count Characters
+8. Find Word Frequency
+9. Enter a New Sentence
+0. Exit
+__________________________________
+Enter your choice: 0
+
+Thank you for using Text Toolkit!
+Goodbye!

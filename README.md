@@ -39,8 +39,9 @@ AscentLabs_Java_Task2/
 │
 ├── src/
 │   └── Main.java
-│
+├── screenshots/
 ├── README.md
+├── REFLECTION.md
 └── .gitignore
 ```
 

@@ -42,7 +42,8 @@ AscentLabs_Java_Task2/
 ├── screenshots/
 ├── README.md
 ├── REFLECTION.md
-└── .gitignore
+├── .gitignore
+└── sample-run.txt
 ```
 
 ## How to Run
